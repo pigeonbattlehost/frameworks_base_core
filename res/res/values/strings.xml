@@ -4524,5 +4524,11 @@
 
     <!-- Cling help message when hiding the navigation bar entering immersive mode [CHAR LIMIT=none] -->
     <string name="immersive_mode_confirmation" msgid="8554991488096662508">Swipe down from the top to exit full screen.</string>
-
+    
+    <!-- Global Actions strings -->
+    <string name="global_action_reboot">Reboot</string>
+    <string name="reboot_normal">Reboot</string>
+    <string name="reboot_recovery">Reboot into recovery</string>
+    <string name="reboot_bootloader">Reboot into fastboot (BETA)</string>
+    
 </resources>
