@@ -17,18 +17,25 @@
 <!-- This is the thumb on the seek bar. -->
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <item android:state_pressed="true"
-          android:state_window_focused="true"
-          android:drawable="@drawable/seek_thumb_pressed" />
+    <item android:state_pressed="true">
+        <shape android:shape="oval">
+            <solid android:color="#B388FF"/>
+            <size android:width="18dp" android:height="18dp"/>
+        </shape>
+    </item>
 
-    <item android:state_focused="true"
-          android:state_window_focused="true"
-          android:drawable="@drawable/seek_thumb_selected" />
+    <item android:state_focused="true">
+        <shape android:shape="oval">
+            <solid android:color="#A56CFF"/>
+            <size android:width="18dp" android:height="18dp"/>
+        </shape>
+    </item>
 
-    <item android:state_selected="true"
-          android:state_window_focused="true"
-          android:drawable="@drawable/seek_thumb_selected" />
-
-    <item android:drawable="@drawable/seek_thumb_normal" />
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#9C4DFF"/>
+            <size android:width="18dp" android:height="18dp"/>
+        </shape>
+    </item>
 
 </selector>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+     SPDX-License-Identifier: BSD-2-Clause
+     Copyright (c) 2026 LICGX
+     
+     This work is based on The Android Open Source Project (Apache 2.0)
+     Modifications and original code are licensed under BSD 2-Clause:
+     
+     - Redistributions of source code must retain the above copyright notice,
+       this list of conditions and the following disclaimer.
+     - Redistributions in binary form must reproduce the above copyright notice,
+       this list of conditions and the following disclaimer in the documentation
+       and/or other materials provided with the distribution.
+     
+     THIS SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND.
+     
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+       android:shape="rectangle">
+    
+    <!-- Dark-Blue bg -->
+    <solid android:color="#1E2A3E" />
+
+    <corners android:radius="999dp" />
+
+    <stroke 
+        android:width="0.5dp"
+        android:color="#2C3E50" />
+
+    <padding
+        android:left="24dp"
+        android:top="12dp"
+        android:right="24dp"
+        android:bottom="12dp" />
+    
+</shape>
